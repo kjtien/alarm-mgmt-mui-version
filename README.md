@@ -1,0 +1,1 @@
+# alarm-mgmt-mui-version
